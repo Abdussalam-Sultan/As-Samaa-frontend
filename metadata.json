@@ -1,0 +1,7 @@
+{
+  "name": "As-Samaa",
+  "description": "A premium Quranic voice search and archive application for exploring the Word of Allah with As-Samaa.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
