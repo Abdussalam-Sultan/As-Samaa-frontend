@@ -132,11 +132,11 @@ export default function App() {
     try {
       const formData = new FormData();
       formData.append("audio", audioBlob, "recitation.webm");
+      const API_URL = import.meta.env.VITE_API_URL || "http://localhost:3000";
 
-      // This endpoint now exists in server.ts
-      const res = await fetch("/api/search", {
-        method: "POST",
-        body: formData,
+      const res = await fetch(`${API_URL}/api/search`, {
+      method: "POST",
+      body: formData,
       }).catch(err => {
         throw { message: "Could not connect to the search server. Please check your internet connection.", type: "network" as ErrorType };
       });

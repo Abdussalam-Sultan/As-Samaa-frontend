@@ -2,7 +2,7 @@ import React from 'react';
 import { motion } from 'motion/react';
 import { Search, BookOpen, Sparkles } from 'lucide-react';
 import { ErrorMessage } from './ErrorMessage';
-import quranData from '../../../quran.json'
+import quranData from '../data/quran.json';
 
 interface Surah {
   number: number;

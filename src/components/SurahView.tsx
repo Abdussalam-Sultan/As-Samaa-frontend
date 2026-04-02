@@ -5,7 +5,7 @@ import { SearchResult } from '../types';
 import { ErrorMessage } from './ErrorMessage';
 import { toPng } from 'html-to-image';
 import { ShareImageTemplate } from './ShareImageTemplate';
-import quranData from '../../../quran.json'
+import quranData from '../data/quran.json';
 
 interface SurahViewProps {
   surahNumber: number;
